@@ -149,7 +149,7 @@ const App = () => {
           onClick={toggleFavoritesVisibility}
           disabled={favorites.length === 0}
         >
-          <Heart size={20} className="me-2" />
+          <span className="me-2">❤️</span>
           {showFavorites ? 'Hide Favorites' : `Show Favorites (${favorites.length})`}
         </button>
       </div>
